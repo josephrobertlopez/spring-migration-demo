@@ -1,5 +1,9 @@
 # Spring Boot 2 to 3 Migration Demo
 
+> **Status:** Finished demo. The migrated app is on the feature branch.
+>
+> **Family:** Talks and demos
+
 This repository demonstrates the migration process from Spring Boot 2 (JDK 1.8) to Spring Boot 3 (JDK 17).
 
 ## Repository Structure
